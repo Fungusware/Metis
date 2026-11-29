@@ -45,7 +45,9 @@ On a Synology NAS (DSM 7.2 or newer, Intel/AMD or ARM64) install the dashboard f
 set **Trust Level** to **Any publisher** (the package is not signed). In **Settings > Package Sources** add `https://www.fungusware.com/synology`.
 Then install **Metis Dashboard** from **Community**; Package Center shows an **Update** button when a new version is out. Open `http://<nas>:9080`
 (agents report to port 9443) and sign in as `metis` / `metis.metis`. You can also download `MetisDashboard-x64-<version>.spk` or
-`MetisDashboard-arm64-<version>.spk` from the Releases page and use **Manual Install**. The agent is installed as on any Linux machine.
+`MetisDashboard-arm64-<version>.spk` from the Releases page and use **Manual Install**.
+
+Install the dashboard on a Synology only from the package. A DSM update can remove an install made with the Linux script, so the dashboard script refuses to run there. If you already installed with the script, do not uninstall it with `--remove-data`: first copy `/var/lib/metis-dashboard` and `/etc/metis-dashboard` somewhere safe, and contact support about moving. The agent has no package and is installed as on any Linux machine, but a DSM update can remove the agent program, and possibly its settings.
 
 ### By hand
 
