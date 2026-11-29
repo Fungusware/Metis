@@ -1,20 +1,20 @@
 {
-    "package":  "MetisAgent",
-    "name":  "Metis Agent",
-    "description":  "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
-    "icon72":  "https://www.fungusware.com/img/synology/metis-72.png",
-    "icon256":  "https://www.fungusware.com/img/synology/metis-256.png",
-    "version":  "2026.11.29-338",
-    "stamp":  "2026.11.29.0338",
-    "changelog":  "Metis Agent is now a Synology package. Install the dashboard and agent on a Synology only from these packages.",
-    "x64":  {
-                "link":  "https://github.com/Fungusware/Metis/releases/download/2026.11.29.0338/MetisAgent-x64-2026.11.29-338.spk",
-                "md5":  "d8c5fae1af8a9ff9996606c1fe2176ee",
-                "size":  48793600
-            },
-    "arm64":  {
-                  "link":  "https://github.com/Fungusware/Metis/releases/download/2026.11.29.0338/MetisAgent-arm64-2026.11.29-338.spk",
-                  "md5":  "9200c6cde06fae50792fe7983e1d52b9",
-                  "size":  46161920
-              }
+  "package": "MetisAgent",
+  "name": "Metis Agent",
+  "description": "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
+  "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
+  "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
+  "version": "2026.11.29-1352",
+  "stamp": "2026.11.29.1352",
+  "changelog": "Rebuilt Map page with tabs and links between machines. An ignored warning shows again if it becomes critical. Machine cards mark ignored readings.",
+  "x64": {
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisAgent-x64-2026.11.29-1352.spk",
+    "md5": "088023a452d5e4f6437df5fd4833e497",
+    "size": 48793600
+  },
+  "arm64": {
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisAgent-arm64-2026.11.29-1352.spk",
+    "md5": "9e1b113b71c1d2bede3ef8ce38fc0f7c",
+    "size": 46161920
+  }
 }
