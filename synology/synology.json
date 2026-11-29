@@ -1,20 +1,20 @@
 {
-    "package":  "MetisDashboard",
-    "name":  "Metis Dashboard",
-    "description":  "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
-    "icon72":  "https://www.fungusware.com/img/synology/metis-72.png",
-    "icon256":  "https://www.fungusware.com/img/synology/metis-256.png",
-    "version":  "2026.11.29-338",
-    "stamp":  "2026.11.29.0338",
-    "changelog":  "Metis Agent is now a Synology package. Install the dashboard and agent on a Synology only from these packages.",
-    "x64":  {
-                "link":  "https://github.com/Fungusware/Metis/releases/download/2026.11.29.0338/MetisDashboard-x64-2026.11.29-338.spk",
-                "md5":  "bf04e3063582b5b5f870b041d0cfbb90",
-                "size":  78653440
-            },
-    "arm64":  {
-                  "link":  "https://github.com/Fungusware/Metis/releases/download/2026.11.29.0338/MetisDashboard-arm64-2026.11.29-338.spk",
-                  "md5":  "c6efcd1b0b085bf02de876693a77f2a0",
-                  "size":  74577920
-              }
+  "package": "MetisDashboard",
+  "name": "Metis Dashboard",
+  "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
+  "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
+  "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
+  "version": "2026.11.29-1352",
+  "stamp": "2026.11.29.1352",
+  "changelog": "Rebuilt Map page with tabs and links between machines. An ignored warning shows again if it becomes critical. Machine cards mark ignored readings.",
+  "x64": {
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisDashboard-x64-2026.11.29-1352.spk",
+    "md5": "a83415d7e58443112f2331321fbe9290",
+    "size": 78684160
+  },
+  "arm64": {
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisDashboard-arm64-2026.11.29-1352.spk",
+    "md5": "c474fd6577dbaf4ce4cc2586c2ec3471",
+    "size": 74608640
+  }
 }
