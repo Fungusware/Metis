@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.11.29-1352",
-  "stamp": "2026.11.29.1352",
-  "changelog": "Rebuilt Map page with tabs and links between machines. An ignored warning shows again if it becomes critical. Machine cards mark ignored readings.",
+  "version": "2026.11.30-441",
+  "stamp": "2026.11.30.0441",
+  "changelog": "Anomaly alerts say what was measured, not guesses. Mark flags as real, expected, false alarm or not sure. Shorter alert rows.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisDashboard-x64-2026.11.29-1352.spk",
-    "md5": "a83415d7e58443112f2331321fbe9290",
-    "size": 78684160
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.30.0441/MetisDashboard-x64-2026.11.30-441.spk",
+    "md5": "2fc209662519f53dd34d36c45644917f",
+    "size": 78755840
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.29.1352/MetisDashboard-arm64-2026.11.29-1352.spk",
-    "md5": "c474fd6577dbaf4ce4cc2586c2ec3471",
-    "size": 74608640
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.11.30.0441/MetisDashboard-arm64-2026.11.30-441.spk",
+    "md5": "a3d214e7d6b83083b7343bee98f8f2c2",
+    "size": 74670080
   }
 }
