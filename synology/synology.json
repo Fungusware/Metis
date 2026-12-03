@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.3-738",
-  "stamp": "2026.12.03.0738",
-  "changelog": "Fixes the Claude Code setup command adding a certificate twice.",
+  "version": "2026.12.3-845",
+  "stamp": "2026.12.03.0845",
+  "changelog": "Thresholds in tabs with a save bar; new large-drive free space defaults; style fixes.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.0738/MetisDashboard-x64-2026.12.3-738.spk",
-    "md5": "8273abc673c223304adfbd2b450c027e",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.0845/MetisDashboard-x64-2026.12.3-845.spk",
+    "md5": "5232aa20fd2909935380133b34076ba9",
     "size": 80691200
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.0738/MetisDashboard-arm64-2026.12.3-738.spk",
-    "md5": "35ceae2526c0a0f39175976efe5ac052",
-    "size": 76472320
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.0845/MetisDashboard-arm64-2026.12.3-845.spk",
+    "md5": "77bf2fe0d85ef88141b975288d409d93",
+    "size": 76482560
   }
 }
