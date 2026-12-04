@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.4-347",
-  "stamp": "2026.12.04.0347",
-  "changelog": "Alert history kept across restarts, host names in alerts, host CPU spikes and gaps in history, correct links for hypervisors.",
+  "version": "2026.12.4-724",
+  "stamp": "2026.12.04.0724",
+  "changelog": "",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0347/MetisDashboard-x64-2026.12.4-347.spk",
-    "md5": "fec6468010ab434cd1c9c3b43c75bd20",
-    "size": 80711680
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0724/MetisDashboard-x64-2026.12.4-724.spk",
+    "md5": "6d22d22a422855a12dcc91cdc6c45fca",
+    "size": 80752640
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0347/MetisDashboard-arm64-2026.12.4-347.spk",
-    "md5": "84214cf435281ab8014c2382821863f8",
-    "size": 76482560
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0724/MetisDashboard-arm64-2026.12.4-724.spk",
+    "md5": "c4c6c1e662cd177a0bab02883746ac30",
+    "size": 76533760
   }
 }
