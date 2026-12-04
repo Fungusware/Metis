@@ -4,17 +4,17 @@
   "description": "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.3-2352",
-  "stamp": "2026.12.03.2352",
-  "changelog": "Warns when a hypervisor host answers but returns no CPU or memory readings.",
+  "version": "2026.12.4-347",
+  "stamp": "2026.12.04.0347",
+  "changelog": "Alert history kept across restarts, host names in alerts, host CPU spikes and gaps in history, correct links for hypervisors.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.2352/MetisAgent-x64-2026.12.3-2352.spk",
-    "md5": "50def49e3099ea083da453da78656905",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0347/MetisAgent-x64-2026.12.4-347.spk",
+    "md5": "951f7d9306d3b40918c54599a5e0f8b5",
     "size": 48793600
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.03.2352/MetisAgent-arm64-2026.12.3-2352.spk",
-    "md5": "62f1cd35ed08d524f3c23a66c1501275",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.04.0347/MetisAgent-arm64-2026.12.4-347.spk",
+    "md5": "a58037409046eea658eb661c764eacde",
     "size": 46161920
   }
 }
