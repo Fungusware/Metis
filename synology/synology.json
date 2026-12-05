@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.5-1225",
-  "stamp": "2026.12.05.1225",
-  "changelog": "Agent uses less memory.",
+  "version": "2026.12.5-1250",
+  "stamp": "2026.12.05.1250",
+  "changelog": "Memory card shows installed and free memory.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.05.1225/MetisDashboard-x64-2026.12.5-1225.spk",
-    "md5": "b56ed185725cbf635e9d4a7afd554a43",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.05.1250/MetisDashboard-x64-2026.12.5-1250.spk",
+    "md5": "1e3687a26242bde0af86dfdce99fefd6",
     "size": 81039360
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.05.1225/MetisDashboard-arm64-2026.12.5-1225.spk",
-    "md5": "32fc6ac447af222d42f285f5ec5ef29f",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.05.1250/MetisDashboard-arm64-2026.12.5-1250.spk",
+    "md5": "3f4d8f360a892f4388a31680bb749f5e",
     "size": 76810240
   }
 }
