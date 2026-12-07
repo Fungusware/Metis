@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.6-659",
-  "stamp": "2026.12.06.0659",
-  "changelog": "Alert email charts show the limit crossed; flowcharts match what is sent; Needs attention rows open the sensor with the problem.",
+  "version": "2026.12.7-351",
+  "stamp": "2026.12.07.0351",
+  "changelog": "",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.06.0659/MetisDashboard-x64-2026.12.6-659.spk",
-    "md5": "51d97dc297591a258f364cd83fced312",
-    "size": 81049600
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.07.0351/MetisDashboard-x64-2026.12.7-351.spk",
+    "md5": "0a5f3ab9b7ba4a88db781f4222dda3d5",
+    "size": 81059840
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.06.0659/MetisDashboard-arm64-2026.12.6-659.spk",
-    "md5": "86fd651055298076c10dd850ad303129",
-    "size": 76820480
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.07.0351/MetisDashboard-arm64-2026.12.7-351.spk",
+    "md5": "2039cc2edcfb3ead407a8e6e6d78ac43",
+    "size": 76830720
   }
 }
