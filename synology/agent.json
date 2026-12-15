@@ -4,17 +4,17 @@
   "description": "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.14-909",
-  "stamp": "2026.12.14.0909",
+  "version": "2026.12.15-613",
+  "stamp": "2026.12.15.0613",
   "changelog": "",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.14.0909/MetisAgent-x64-2026.12.14-909.spk",
-    "md5": "fedcbe74653d7dcc0da56432433cc51e",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.15.0613/MetisAgent-x64-2026.12.15-613.spk",
+    "md5": "ea28b882b885d1aa074dc1f41e6a364a",
     "size": 48824320
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.14.0909/MetisAgent-arm64-2026.12.14-909.spk",
-    "md5": "e8485931ddb8f0bfd3a67ea8143138ec",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.15.0613/MetisAgent-arm64-2026.12.15-613.spk",
+    "md5": "73f4f6c437a1b87170ab1b05bb45596a",
     "size": 46213120
   }
 }
