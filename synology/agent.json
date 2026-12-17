@@ -4,17 +4,17 @@
   "description": "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.17-101",
-  "stamp": "2026.12.17.0101",
-  "changelog": "Network speeds in bits per second; waiting updates shown and rechecked; Update all agents; Dell fan speeds.",
+  "version": "2026.12.17-2340",
+  "stamp": "2026.12.17.2340",
+  "changelog": "Change the sensors on a dashboard chart card. Tabs and a pairing QR code in the Add dialog.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.0101/MetisAgent-x64-2026.12.17-101.spk",
-    "md5": "7bda428b2400aedc876d02f46952b252",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.2340/MetisAgent-x64-2026.12.17-2340.spk",
+    "md5": "df2d85bba359c8dbcf49b47edb8f0301",
     "size": 48834560
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.0101/MetisAgent-arm64-2026.12.17-101.spk",
-    "md5": "5910f08e2f7ebd655eb6722bd644d3e2",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.2340/MetisAgent-arm64-2026.12.17-2340.spk",
+    "md5": "759e529978aed84464878cbe46ad0eef",
     "size": 46223360
   }
 }
