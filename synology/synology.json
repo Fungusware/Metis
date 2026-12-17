@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.17-101",
-  "stamp": "2026.12.17.0101",
-  "changelog": "Network speeds in bits per second; waiting updates shown and rechecked; Update all agents; Dell fan speeds.",
+  "version": "2026.12.17-2340",
+  "stamp": "2026.12.17.2340",
+  "changelog": "Change the sensors on a dashboard chart card. Tabs and a pairing QR code in the Add dialog.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.0101/MetisDashboard-x64-2026.12.17-101.spk",
-    "md5": "b788d6a8f18e81303900aaf2a466993d",
-    "size": 81971200
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.2340/MetisDashboard-x64-2026.12.17-2340.spk",
+    "md5": "8702dd9ca89b86f24c860ce7c9c1eaac",
+    "size": 82135040
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.0101/MetisDashboard-arm64-2026.12.17-101.spk",
-    "md5": "83839d2bc595cd31adb040972dcb294c",
-    "size": 77711360
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.17.2340/MetisDashboard-arm64-2026.12.17-2340.spk",
+    "md5": "f1d528fdfc8668077e3d9d87ff9e67da",
+    "size": 77875200
   }
 }
