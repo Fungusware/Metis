@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.22-525",
-  "stamp": "2026.12.22.0525",
-  "changelog": "Sensors: the Statistics view draws box plots, and the whole-fleet Now view is one sortable row per machine.",
+  "version": "2026.12.22-929",
+  "stamp": "2026.12.22.0929",
+  "changelog": "Settings are protected during updates: the database is backed up first and unreadable settings are reported.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.22.0525/MetisDashboard-x64-2026.12.22-525.spk",
-    "md5": "f796c7887443d84880d6af7b6446e7e2",
-    "size": 82339840
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.22.0929/MetisDashboard-x64-2026.12.22-929.spk",
+    "md5": "bdcea09b996f93841c0e9df86c452527",
+    "size": 82350080
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.22.0525/MetisDashboard-arm64-2026.12.22-525.spk",
-    "md5": "51afa56eaa3452beee8ccfca58cd1773",
-    "size": 78080000
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.22.0929/MetisDashboard-arm64-2026.12.22-929.spk",
+    "md5": "b801b393400f195633d960504f9662cf",
+    "size": 78069760
   }
 }
