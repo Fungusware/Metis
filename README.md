@@ -1,6 +1,6 @@
 # Metis
 
-Hardware monitoring for Windows and Linux machines: a small agent on each machine, and one dashboard (it runs on Windows or Linux) that
+Hardware monitoring for Windows and Linux computers: a small agent on each computer, and one dashboard (it runs on Windows or Linux) that
 shows their temperatures, load, memory and disk health. It runs on your own network. Free for up to 5 machines.
 
 **Product page, pricing and help:** https://metis.fungusware.com
@@ -16,7 +16,7 @@ Get the latest files from the [Releases page](https://github.com/Fungusware/Meti
 | `Metis-Dashboard-linux-arm64.tar.gz` | The dashboard for 64-bit ARM Linux, such as a Raspberry Pi 4 or 5. |
 | `MetisDashboard-x64-<version>.spk`, `MetisDashboard-arm64-<version>.spk` | The dashboard as a Synology DSM 7.2+ package (Package Center). |
 | `MetisAgent-x64-<version>.spk`, `MetisAgent-arm64-<version>.spk` | The agent as a Synology DSM 7.2+ package. |
-| `Metis-Agent-win-x64.zip` | The agent for Windows. Install it on each Windows machine you want to watch. |
+| `Metis-Agent-win-x64.zip` | The agent for Windows. Install it on each Windows computer you want to watch. |
 | `Metis-Agent-linux-x64.tar.gz` | The agent for Linux PCs and servers (64-bit Intel and AMD). |
 | `Metis-Agent-linux-arm64.tar.gz` | The agent for 64-bit ARM Linux, such as a Raspberry Pi 4 or 5. |
 
@@ -48,7 +48,7 @@ Then install **Metis Dashboard** from **Community**; Package Center shows an **U
 (agents report to port 9443) and sign in as `metis` / `metis.metis`. You can also download `MetisDashboard-x64-<version>.spk` or
 `MetisDashboard-arm64-<version>.spk` from the Releases page and use **Manual Install**.
 
-**Metis Agent** is in the same package source. It reports the NAS as a machine; its setup screen asks for the dashboard address, enrollment key and access key. As a package it cannot run as root, so it does not report gateway latency or packet loss and cannot read the system log. For drive health and RAID state, also add the NAS over SNMP.
+**Metis Agent** is in the same package source. It reports the NAS as a computer; its setup screen asks for the dashboard address and the agent key. As a package it cannot run as root, so it does not report gateway latency or packet loss and cannot read the system log. For drive health and RAID state, also add the NAS over SNMP.
 
 On a Synology, install the dashboard and the agent only from their packages. A DSM update can remove an install made with a Linux script, so both Linux scripts refuse to run there. Do not uninstall an existing script install with `--remove-data`. For the dashboard, first copy `/var/lib/metis-dashboard` and `/etc/metis-dashboard` somewhere safe, and contact support about moving. For the agent, follow [Move a Synology agent to the package](https://metis.fungusware.com/docs/getting-started#synology-move).
 
