@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.23-627",
-  "stamp": "2026.12.23.0627",
-  "changelog": "Offline devices no longer hold up the dashboard, faster pages, clearer errors, relay pairing for Linux agents, wall screen network readings fixed.",
+  "version": "2026.12.24-552",
+  "stamp": "2026.12.24.0552",
+  "changelog": "Scan finds everything Metis can watch, one agent key, Modbus devices, one Devices list, fewer false alarms.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.23.0627/MetisDashboard-x64-2026.12.23-627.spk",
-    "md5": "e9d770d01d3faf464848912c04dbca7d",
-    "size": 82339840
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0552/MetisDashboard-x64-2026.12.24-552.spk",
+    "md5": "03b7e24811af31df2a5bab76c260b2d2",
+    "size": 82606080
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.23.0627/MetisDashboard-arm64-2026.12.23-627.spk",
-    "md5": "28505f7d43a11f7f12ef83c5c930cfc1",
-    "size": 78080000
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0552/MetisDashboard-arm64-2026.12.24-552.spk",
+    "md5": "57d5be2a60bcbe1c0f1b22c801e66b04",
+    "size": 78336000
   }
 }
