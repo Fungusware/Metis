@@ -4,17 +4,17 @@
   "description": "Shows the health of every machine, hypervisor, server controller and network device in one place. Metis agents report to it.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.24-704",
-  "stamp": "2026.12.24.0704",
-  "changelog": "Agent updates run in the dashboard and carry on without the page; Update all no longer stops early.",
+  "version": "2026.12.24-912",
+  "stamp": "2026.12.24.0912",
+  "changelog": "Faster Update all, details in their own window, and Map and Network layouts for view-only users.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0704/MetisDashboard-x64-2026.12.24-704.spk",
-    "md5": "903c300c0dac0d6b743d2cf75a49d7d2",
-    "size": 82636800
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0912/MetisDashboard-x64-2026.12.24-912.spk",
+    "md5": "d5c4896093d6b2076aac88012df96f2a",
+    "size": 82647040
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0704/MetisDashboard-arm64-2026.12.24-704.spk",
-    "md5": "a6b0c95d0d443d930fcb31217f94f774",
-    "size": 78366720
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.24.0912/MetisDashboard-arm64-2026.12.24-912.spk",
+    "md5": "5a998cb7a65633a25ee511fe23aabe09",
+    "size": 78376960
   }
 }
