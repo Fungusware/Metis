@@ -27,7 +27,7 @@ One line downloads the current version and installs it.
 Windows, in PowerShell as Administrator:
 
 ```powershell
-irm https://metis.fungusware.com/agent.ps1 | iex
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; irm https://metis.fungusware.com/agent.ps1 | iex
 ```
 
 Linux (picks 64-bit Intel/AMD or ARM by itself):
