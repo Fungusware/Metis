@@ -4,17 +4,17 @@
   "description": "Reports this NAS to a Metis dashboard: CPU, memory, network, disk activity and volume space. For drive health, add the NAS to the dashboard over SNMP as well.",
   "icon72": "https://www.fungusware.com/img/synology/metis-72.png",
   "icon256": "https://www.fungusware.com/img/synology/metis-256.png",
-  "version": "2026.12.26-214",
-  "stamp": "2026.12.26.0214",
-  "changelog": "",
+  "version": "2026.12.27-345",
+  "stamp": "2026.12.27.0345",
+  "changelog": "Solar inverter fault codes.",
   "x64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.26.0214/MetisAgent-x64-2026.12.26-214.spk",
-    "md5": "1fb7166839641c087f946fca5e61e5f5",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.27.0345/MetisAgent-x64-2026.12.27-345.spk",
+    "md5": "0ba063056d5b715a4412dca6f63c88f7",
     "size": 48855040
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.26.0214/MetisAgent-arm64-2026.12.26-214.spk",
-    "md5": "0050cafa99eec9811a6f53348a029053",
+    "link": "https://github.com/Fungusware/Metis/releases/download/2026.12.27.0345/MetisAgent-arm64-2026.12.27-345.spk",
+    "md5": "823ad9dcba2e282317a3141adcd08288",
     "size": 46233600
   }
 }
